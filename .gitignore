@@ -1,0 +1,8 @@
+car_price_venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+.vscode/
+catboost_info/
